@@ -19,6 +19,6 @@ Once you have both of those, go into the JS-Musicbot-master folder. Open *config
 
 Fill in the token field with your bot token. Make sure to only paste your token, and don't erase the quotes.
 Fill in the yt_api field with your YouTube Data API key. Make sure to only paste your key, and once again, don't erase the quotes.
-Fill in the prefix field with a prefix of your choice.
+Fill in the prefix field with a prefix of your choice. The default prefix is "!".
 
 You have successfully set up JS Musicbot.
